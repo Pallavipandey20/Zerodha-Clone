@@ -1,0 +1,8 @@
+for running frontend folder 
+C:\Users\hp\Desktop\PROJECT\ZERODHA CLONE\frontend> npm start
+
+for running backend folder 
+C:\Users\hp\Desktop\PROJECT\ZERODHA CLONE\frontend> nodemon app.js
+
+for running dashboard folder 
+C:\Users\hp\Desktop\PROJECT\ZERODHA CLONE\frontend> npm start
